@@ -52,7 +52,7 @@
         "dizzy": "^2.3.0",
         "dizzy-promisify-bluebird": "^1.1.1",
         "findhit-proxywrap": "^0.3.12",
-        "glob": "^7.1.6",
+        "glob": "^14.0.6",
         "helmet": "^4.1.1",
         "moment": "^2.31.0",
         "mustache": "^4.0.1",
